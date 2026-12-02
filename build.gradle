@@ -168,7 +168,7 @@ def versions = [
         authCheckerLib                  : '3.2.3',
         ccdClient                       : '5.4.0',
         commonsFileuploadVersion        : '1.6.0',
-        feignHttpClient                 : '13.18',
+        feignHttpClient                 : '13.19',
         httpclient5                     : '5.6.5',
         jackson                         : '2.23.0',
         junitJupiter                    : '6.0.3',
