@@ -184,7 +184,6 @@ def versions = [
         springDocUi                     : '3.2.1',
         swaggerAnnotations              : '3.0.0',
         fortifyClient                   : '1.4.10',
-        tomcat                          : '11.0.29'
 ]
 
 dependencyManagement {
@@ -235,7 +234,9 @@ dependencies {
     implementation group: 'com.github.hmcts', name: 'auth-checker-lib', version: versions.authCheckerLib
     implementation group: 'com.github.hmcts', name: 'service-auth-provider-java-client', version: versions.serviceAuthProviderClient
     implementation group: 'com.github.hmcts', name: 'core-case-data-store-client', version: versions.ccdClient
-    implementation group: 'com.github.hmcts', name: 'probate-commons', version: versions.probateCommons
+    implementation("com.github.hmcts:probate-commons:${versions.probateCommons}") {
+        exclude group: 'io.springfox'
+    }
     implementation group: 'com.microsoft.azure', name: 'applicationinsights-core', version: versions.applicationInsightsVersion
     implementation group: 'com.microsoft.azure', name: 'applicationinsights-runtime-attach', version: versions.applicationInsightsVersion
     implementation group: 'org.pitest', name: 'pitest', version: '1.30.2'
@@ -243,11 +244,6 @@ dependencies {
     implementation group: 'net.logstash.logback', name: 'logstash-logback-encoder', version: '9.0'
     implementation group: 'com.github.ben-manes.caffeine', name: 'caffeine', version: '3.3.1'
     implementation group: 'com.launchdarkly', name: 'launchdarkly-java-server-sdk', version: '7.20.0'
-
-    //Solves CVE-2025-48989
-    implementation group: 'org.apache.tomcat.embed', name: 'tomcat-embed-core', version: versions.tomcat
-    implementation group: 'org.apache.tomcat.embed', name: 'tomcat-embed-el', version: versions.tomcat
-    implementation group: 'org.apache.tomcat.embed', name: 'tomcat-embed-websocket', version: versions.tomcat
 
     testImplementation group: 'org.springframework.boot', name: 'spring-boot-starter-test', version: versions.springBoot
     testImplementation group: 'org.springframework.boot', name: 'spring-boot-starter-webmvc-test', version: versions.springBoot
