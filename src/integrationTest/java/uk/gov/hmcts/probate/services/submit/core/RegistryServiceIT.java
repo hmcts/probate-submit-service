@@ -81,10 +81,10 @@ class RegistryServiceIT {
     void shouldNotChangeRegistryIfRegistryPreviouslyPopulatedAndLanguagePreferenceNotWelsh() {
         GrantOfRepresentationData grantOfRepresentationData =
             GrantOfRepresentationData.builder().languagePreferenceWelsh(Boolean.FALSE)
-                .registryLocation(RegistryLocation.BIRMINGHAM).build();
+                .registryLocation(RegistryLocation.CTSC).build();
 
         registryService.updateRegistry(grantOfRepresentationData);
-        assertEquals(RegistryLocation.BIRMINGHAM, grantOfRepresentationData.getRegistryLocation());
+        assertEquals(RegistryLocation.CTSC, grantOfRepresentationData.getRegistryLocation());
 
 
         CaveatData caveatData =

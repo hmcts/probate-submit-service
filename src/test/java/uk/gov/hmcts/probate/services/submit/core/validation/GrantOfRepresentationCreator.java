@@ -63,7 +63,7 @@ public class GrantOfRepresentationCreator {
         grantOfRepresentationData.setDeceasedAnyChildren(false);
         grantOfRepresentationData.setDeceasedAnyOtherNames(false);
 
-        grantOfRepresentationData.setRegistryLocation(RegistryLocation.BIRMINGHAM);
+        grantOfRepresentationData.setRegistryLocation(RegistryLocation.CTSC);
         grantOfRepresentationData.setDeceasedHasAssetsOutsideUK(true);
         grantOfRepresentationData.setIhtFormId(IhtFormType.optionIHT205);
         grantOfRepresentationData.setIhtFormCompletedOnline(true);
@@ -126,7 +126,7 @@ public class GrantOfRepresentationCreator {
         aliasNameCollectionMember.setValue(aliasName);
         grantOfRepresentationData.setDeceasedAliasNameList(Lists.newArrayList(aliasNameCollectionMember));
 
-        grantOfRepresentationData.setRegistryLocation(RegistryLocation.BIRMINGHAM);
+        grantOfRepresentationData.setRegistryLocation(RegistryLocation.CTSC);
         grantOfRepresentationData.setDeceasedHasAssetsOutsideUK(true);
         grantOfRepresentationData.setIhtFormId(IhtFormType.optionIHT205);
         grantOfRepresentationData.setIhtFormCompletedOnline(true);
