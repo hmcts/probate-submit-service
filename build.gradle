@@ -182,7 +182,7 @@ def versions = [
         serviceAuthProviderClient       : '6.1.2',
         springBoot                      : '4.1.2',
         springCloudWiremock             : '5.0.3',
-        springDocUi                     : '3.2.1',
+        springDocUi                     : '3.3.0',
         swaggerAnnotations              : '3.0.0',
 ]
 
